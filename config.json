@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartutringify",
+        "uuid": 12472740,
+        "checksum": "wc96h"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
